@@ -1,0 +1,79 @@
+/* General layout */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+/* Bot Collection and Army Layout */
+.bot-collection,
+.your-bot-army {
+  margin-top: 40px;
+}
+
+.bot-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Bot Cards */
+.bot-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  padding: 15px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.bot-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.bot-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.bot-card h3 {
+  margin: 10px 0 5px;
+  color: #0077cc;
+}
+
+.bot-card p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Discharge Button */
+.discharge-button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.discharge-button:hover {
+  background-color: #c0392b;
+}
